@@ -1,0 +1,356 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link rel="stylesheet" href="../boostrap/style/about.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.7.2/font/bootstrap-icons.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-gradient fixed-top">
+        <div class="container">
+            <a class="navbar-brand logo" href="#">
+                <i class="bi bi-sign-no-parking-fill"></i>
+                Yash
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav2">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav2">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link " href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">About me </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Portfolio</a>
+                    </li>
+                   
+                    <li class="nav-item">
+                        <a class="btn btn-outline-light ms-2" href="#">Contact Us</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <section class="hero-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <h1>Welcome to Our Website</h1>
+                    <p>This is a simple hero section created using Bootstrap.</p>
+                    <a href="#" class="btn btn-primary">Get Started</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <div class="bg-light">
+        <div class="container py-5">
+            <div class="row">
+
+                <div class="col-12 mb-4">
+                    <div class="profile-header position-relative mb-4">
+                        <div class="position-absolute top-0 end-0 p-3">
+                            <button class="btn btn-light"><i class="fas fa-edit me-2"></i>Edit Cover</button>
+                        </div>
+                    </div>
+                    <div class="text-center">
+                        <div class="position-relative d-inline-block">
+                            <img src="../boostrap/images/profile.jpg" class="rounded-circle profile-pic"
+                                alt="Profile Picture">
+                            <button class="btn btn-primary btn-sm position-absolute bottom-0 end-0 rounded-circle">
+                                <i class="fas fa-camera"></i>
+                            </button>
+                        </div>
+                        <h3 class="mt-3 mb-1">Yash chowdhury</h3>
+                        <p class="text-muted mb-3">Senior Product Devolopar</p>
+                        <div class="d-flex justify-content-center gap-2 mb-4">
+                            <button class="btn btn-outline-primary"><i class="fas fa-envelope me-2"></i>Message</button>
+                            <button class="btn btn-primary"><i class="fas fa-user-plus me-2"></i>Connect</button>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="col-12">
+                    <div class="card border-0 shadow-sm">
+                        <div class="card-body p-0">
+                            <div class="row g-0">
+
+                                <div class="col-lg-3 border-end">
+                                    <div class="p-4">
+                                        <div class="nav flex-column nav-pills">
+                                            <a class="nav-link active" href="#"><i class="fas fa-user me-2"></i>Personal
+                                                Info</a>
+                                            <a class="nav-link" href="#"><i class="fas fa-lock me-2"></i>Security</a>
+                                            <a class="nav-link" href="#"><i
+                                                    class="fas fa-bell me-2"></i>Notifications</a>
+                                            <a class="nav-link" href="#"><i
+                                                    class="fas fa-credit-card me-2"></i>Billing</a>
+                                            <a class="nav-link" href="#"><i
+                                                    class="fas fa-chart-line me-2"></i>Activity</a>
+                                        </div>
+                                    </div>
+                                </div>
+
+
+                                <div class="col-lg-9">
+                                    <div class="p-4">
+
+                                        <div class="mb-4">
+                                            <h5 class="mb-4">Personal Information</h5>
+                                            <div class="row g-3">
+                                                <div class="col-md-6">
+                                                    <label class="form-label">First Name</label>
+                                                    <input type="text" class="form-control" value="yash">
+                                                </div>
+                                                <div class="col-md-6">
+                                                    <label class="form-label">Last Name</label>
+                                                    <input type="text" class="form-control" value="chowdhury">
+                                                </div>
+                                                <div class="col-md-6">
+                                                    <label class="form-label">Email</label>
+                                                    <input type="email" class="form-control" value="yash@example.com">
+                                                </div>
+                                                <div class="col-md-6">
+                                                    <label class="form-label">Phone</label>
+                                                    <input type="tel" class="form-control" value="01951993302">
+                                                </div>
+                                                <div class="col-12">
+                                                    <label class="form-label">Bio</label>
+                                                    <textarea class="form-control"
+                                                        rows="4">Product designer with 5+ years of experience in creating user-centered digital solutions. Passionate about solving complex problems through simple and elegant designs.</textarea>
+                                                </div>
+                                            </div>
+                                        </div>
+
+
+                                        <div class="row g-4 mb-4">
+                                            <div class="col-md-6">
+                                                <div class="settings-card card">
+                                                    <div class="card-body">
+                                                        <div class="d-flex justify-content-between align-items-center">
+                                                            <div>
+                                                                <h6 class="mb-1">Two-Factor Authentication</h6>
+                                                                <p class="text-muted mb-0 small">Add an extra layer of
+                                                                    security</p>
+                                                            </div>
+                                                            <div class="form-check form-switch">
+                                                                <input class="form-check-input" type="checkbox" checked>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="col-md-6">
+                                                <div class="settings-card card">
+                                                    <div class="card-body">
+                                                        <div class="d-flex justify-content-between align-items-center">
+                                                            <div>
+                                                                <h6 class="mb-1">Email Notifications</h6>
+                                                                <p class="text-muted mb-0 small">Receive activity
+                                                                    updates
+                                                                </p>
+                                                            </div>
+                                                            <div class="form-check form-switch">
+                                                                <input class="form-check-input" type="checkbox" checked>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+
+
+                                        <div>
+                                            <h5 class="mb-4">Recent Activity</h5>
+                                            <div class="activity-item mb-3">
+                                                <h6 class="mb-1">Updated profile picture</h6>
+                                                <p class="text-muted small mb-0">2 hours ago</p>
+                                            </div>
+                                            <div class="activity-item mb-3">
+                                                <h6 class="mb-1">Changed password</h6>
+                                                <p class="text-muted small mb-0">Yesterday</p>
+                                            </div>
+                                            <div class="activity-item">
+                                                <h6 class="mb-1">Updated billing information</h6>
+                                                <p class="text-muted small mb-0">3 days ago</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <section class="logo-cloud py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-5">Trusted by Industry Leaders</h2>
+            <div class="row row-cols-2 row-cols-md-3 row-cols-lg-6 g-4 justify-content-center align-items-center">
+                <div class="col">
+                    <div class="logo-item text-center">
+                        <i class="bi bi-apple fs-1"></i>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="logo-item text-center">
+                        <i class="bi bi-microsoft fs-1"></i>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="logo-item text-center">
+                        <i class="bi bi-google fs-1"></i>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="logo-item text-center">
+                        <i class="bi bi-reddit fs-1"></i>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="logo-item text-center">
+                        <i class="bi bi-facebook fs-1"></i>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="logo-item text-center">
+                        <i class="bi bi-twitter fs-1"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-12 text-center mb-5">
+                <span class="custom-badge text-white mb-3 d-inline-block">Our Services</span>
+                <h2 class="display-5 fw-bold mb-3">What We Offer</h2>
+                <p class="text-muted">Discover our range of professional services tailored to your needs</p>
+            </div>
+        </div>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="service-card h-100 p-4">
+                    <div class="icon-wrapper mb-4">
+                        <svg width="32" height="32" fill="white" viewBox="0 0 16 16" class="bi bi-laptop">
+                            <path
+                                d="M13.5 3a.5.5 0 0 1 .5.5V11H2V3.5a.5.5 0 0 1 .5-.5h11zm-11-1A1.5 1.5 0 0 0 1 3.5V12h14V3.5A1.5 1.5 0 0 0 13.5 2h-11zM0 12.5h16a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 0 12.5z" />
+                        </svg>
+                    </div>
+                    <h4 class="service-title text-center mb-3">Web Development</h4>
+                    <p class="service-text text-center mb-0">Create stunning, responsive websites tailored to your
+                        brand's
+                        unique vision and goals.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="service-card h-100 p-4">
+                    <div class="icon-wrapper mb-4">
+                        <svg width="32" height="32" fill="white" viewBox="0 0 16 16" class="bi bi-phone">
+                            <path
+                                d="M11 1a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1h6zM5 0a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2H5z" />
+                            <path d="M8 14a1 1 0 1 0 0-2 1 1 0 0 0 0 2z" />
+                        </svg>
+                    </div>
+                    <h4 class="service-title text-center mb-3">Mobile Apps</h4>
+                    <p class="service-text text-center mb-0">Build powerful mobile applications that engage users and
+                        drive
+                        results.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="service-card h-100 p-4">
+                    <div class="icon-wrapper mb-4">
+                        <svg width="32" height="32" fill="white" viewBox="0 0 16 16" class="bi bi-graph-up">
+                            <path
+                                d="M0 0h1v15h15v1H0V0Zm14.817 3.113a.5.5 0 0 1 .07.704l-4.5 5.5a.5.5 0 0 1-.74.037L7.06 6.767l-3.656 5.027a.5.5 0 0 1-.808-.588l4-5.5a.5.5 0 0 1 .758-.06l2.609 2.61 4.15-5.073a.5.5 0 0 1 .704-.07Z" />
+                        </svg>
+                    </div>
+                    <h4 class="service-title text-center mb-3">Analytics</h4>
+                    <p class="service-text text-center mb-0">Transform your data into actionable insights with our
+                        advanced
+                        analytics solutions.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 footer-section">
+                    <div class="footer-logo">CompanyName</div>
+                    <p class="footer-about">We are dedicated to providing the best service to our customers. Our mission
+                        is to create innovative solutions that make a difference in people's lives.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+
+                <div class="col-lg-2 col-md-6 footer-section">
+                    <h5>Quick Links</h5>
+                    <ul class="footer-links">
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Services</a></li>
+                        <li><a href="#">Products</a></li>
+                        <li><a href="#">Contact</a></li>
+                        <li><a href="#">Careers</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-2 col-md-6 footer-section">
+                    <h5>Support</h5>
+                    <ul class="footer-links">
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Contact Support</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-4 footer-section">
+                    <h5>Newsletter</h5>
+                    <p class="footer-about">Subscribe to our newsletter for updates, news, and exclusive offers.</p>
+                    <div class="footer-newsletter">
+                        <input type="email" placeholder="Enter your email">
+                        <button class="newsletter-btn">
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <ul class="footer-bottom-links">
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Cookie Policy</a></li>
+                </ul>
+                <p>© 2024 CompanyName. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
